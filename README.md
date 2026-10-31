@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Shady — building useful things, one idea at a time. Web tools, interactive experiences and experiments." />
+  <img src="./assets/profile-banner.svg" width="100%" alt="H. Hyusein — building useful things, one idea at a time. Web tools, interactive experiences and experiments." />
 </p>
 
 <p align="center">
   <a href="#selected-projects">Explore my work</a> &nbsp; / &nbsp;
   <a href="https://github.com/xMrShadyx/Projects">Project collection</a> &nbsp; / &nbsp;
-  <a href="mailto:daredevil91138@gmail.com">Get in touch</a>
+  <a href="mailto:hhyusein91@gmail.com">Get in touch</a>
 </p>
 
-## Hey, I'm Shady.
+## Hey, I'm H. Hyusein.
 
 I'm a self-taught developer who enjoys turning ideas into things people can use. I like solving practical problems, automating repetitive work, and making software feel simple.
 
