@@ -18,7 +18,7 @@ Lately, I've been building browser-based tools and interactive projects under **
 
 | Project | What it does | Explore |
 | :--- | :--- | :--- |
-| **Media Forge** | A browser-based toolkit for video, audio, images, documents and PDFs. Convert files, create GIFs, organize PDF pages, and add text, images or handwritten signatures in a visual editor. | [Code & overview →](https://github.com/xMrShadyx/Projects/tree/main/media-forge) |
+| **PDfEzy** | A browser-based toolkit for video, audio, images, documents and PDFs. Convert files, create GIFs, organize PDF pages, and add text, images or handwritten signatures in a visual editor. | [Code & overview →](https://pdfezy.com) |
 | **Shady Build Forge** | An interactive RPG character build calculator. Compare two builds side by side, try equipment and attribute combinations, and save or export your setup. | [Code & overview →](https://github.com/xMrShadyx/Projects/tree/main/shady-build-forge) |
 
 These projects are evolving. Their READMEs include setup instructions, features and current limitations. Hosted previews currently require owner access; the source code is public.
